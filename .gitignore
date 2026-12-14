@@ -1,0 +1,5 @@
+node_modules/
+.sporelink/
+.sporelink-dev/
+*.log
+.DS_Store

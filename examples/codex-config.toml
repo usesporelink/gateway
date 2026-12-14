@@ -1,0 +1,10 @@
+# Add to ~/.codex/config.toml, then: export SPORELINK_API_KEY=sl-...
+# Or skip this file and run:  sporelink codex -m openai/gpt-6.2-sol
+model = "openai/gpt-6.2-sol"
+model_provider = "sporelink"
+
+[model_providers.sporelink]
+name = "Sporelink"
+base_url = "http://127.0.0.1:8377/v1"
+env_key = "SPORELINK_API_KEY"
+wire_api = "responses"

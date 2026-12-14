@@ -1,0 +1,45 @@
+# Contributing
+
+Thanks for helping. Bug reports, fixes and small focused features are all welcome.
+
+## Ground rules
+
+- **One file, no dependencies.** The gateway is `sporelink.mjs` and runs on a plain Node.js 18 install. Please keep it that way: use what Node ships with.
+- **Your machine, your data.** The gateway sends nothing anywhere except the request itself, to OpenRouter. Changes must keep it that way. No telemetry.
+- **Small pull requests.** One change per pull request is easier to review and to release.
+
+## Run it from the source
+
+```bash
+git clone https://github.com/usesporelink/gateway sporelink-gateway
+cd sporelink-gateway
+node sporelink.mjs help
+```
+
+Use a separate config folder while you develop, so your real keys stay out of it:
+
+```bash
+export SPORELINK_HOME=$PWD/.sporelink-dev
+```
+
+## Tests
+
+```bash
+npm test
+```
+
+The tests start the real gateway against a stand-in for OpenRouter on your machine. They need no network and no OpenRouter key, and they run on macOS, Linux and Windows with Node.js 18 or newer. Add a test for every behaviour you change.
+
+## Pull requests
+
+1. Fork the repository and create a branch from `main`.
+2. Make your change, with a test.
+3. Run `npm test` and `node --check sporelink.mjs`.
+4. Add a line under an `Unreleased` heading in `CHANGELOG.md` if users will notice the change.
+5. Open the pull request and describe what changes for someone using the gateway.
+
+## Reporting bugs
+
+Open an issue with the bug report form. Include `sporelink --version`, your operating system, your Node.js version and the command you ran. Never paste your OpenRouter key or a local `sl-` key; remove them from any log you share.
+
+Security problems go through a private report instead: see [SECURITY.md](SECURITY.md).
