@@ -28,7 +28,7 @@ export SPORELINK_HOME=$PWD/.sporelink-dev
 npm test
 ```
 
-The tests start the real gateway against a stand-in for OpenRouter on your machine. They need no network and no OpenRouter key, and they run on macOS, Linux and Windows with Node.js 18 or newer. Add a test for every behaviour you change.
+The tests start the real gateway against a stand-in for OpenRouter on your machine. They need no network and no OpenRouter key, and they run with Node.js 18 or newer; CI runs them on Linux and Windows. Add a test for every behaviour you change.
 
 ## Pull requests
 

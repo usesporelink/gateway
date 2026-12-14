@@ -248,7 +248,7 @@ cd sporelink-gateway
 npm test
 ```
 
-The tests start the real gateway against a stand-in for OpenRouter, with no network and no key. CI runs them on macOS, Linux and Windows with Node.js 18, 22 and 24. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
+The tests start the real gateway against a stand-in for OpenRouter, with no network and no key. CI runs them on Linux and Windows with Node.js 18, 22 and 24. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

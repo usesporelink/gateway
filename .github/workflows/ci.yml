@@ -16,7 +16,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        # GitHub has not given this account macOS runners yet (those jobs wait 15 minutes and are
+        # cancelled). Add macos-latest back here once it does.
+        os: [ubuntu-latest, windows-latest]
         node: [18, 22, 24]
     steps:
       - uses: actions/checkout@v5
